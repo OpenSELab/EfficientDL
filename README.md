@@ -29,3 +29,5 @@ We are in- ResNet50,MobileNetV3,EfficientNet-B0,MaxViT-T,Swin-B,DaViT-T was test
 <li>In the demo folder, we have the code acquisition_Functions.py of the collected function, all the Bayesian optimized code, and provide a bayesian_optimisation.py of test examples.</li>
 <li>We store the code for the ablation experiment in the Ablation folder.</li>
 </ul>
+The distribution of each image classification dataset in the dataset is shown in the following figure.
+![image](dataset/dataset.png)
