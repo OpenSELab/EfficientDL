@@ -30,4 +30,9 @@ We are in- ResNet50,MobileNetV3,EfficientNet-B0,MaxViT-T,Swin-B,DaViT-T was test
 <li>We store the code for the ablation experiment in the Ablation folder.</li>
 </ul>
 The distribution of each image classification dataset in the dataset is shown in the following figure.
-![image](dataset/dataset.png)
+
+![数据分布](https://github.com/OpenSELab/EfficientDL/blob/main/dataset/dataset.png)
+
+Our pre-trained model and the pre-trained model after we recommend 6 examples are in the Baidu network disk link below.
+https://pan.baidu.com/s/1mftecYgKK5np1sxtBstoHw?pwd=7hnp 
+
